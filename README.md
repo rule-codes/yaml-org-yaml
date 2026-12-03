@@ -1,6 +1,6 @@
-# yaml-standard
+# yaml-org-yaml
 
-Use this package when you are writing a YAML 1.2 parser, composer or emitter and need the standard's information models to target: the event stream of `YAML.Serialization.Stream` and the node graph of `YAML.Representation.Graph`. Build a graph with `YAML.Representation.Graph.Builder`. This package doesn't read or write YAML text. To parse YAML, use swift-yaml.
+Use this package when you are writing a YAML 1.2 parser, composer or emitter and need the information models of the specification at yaml.org to target: the event stream of `YAML.Serialization.Stream` and the node graph of `YAML.Representation.Graph`. Build a graph with `YAML.Representation.Graph.Builder`. This package doesn't read or write YAML text. To parse YAML, use swift-yaml.
 
 ## Laws
 

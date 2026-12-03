@@ -3,7 +3,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "yaml-standard",
+    name: "yaml-org-yaml",
     platforms: [
         .macOS(.v27),
         .iOS(.v27),
@@ -12,7 +12,7 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "YAML Standard", targets: ["YAML Standard"])
+        .library(name: "YAML Org YAML", targets: ["YAML Org YAML"])
     ],
     dependencies: [
         .package(
@@ -34,19 +34,19 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "YAML Standard",
+            name: "YAML Org YAML",
             dependencies: [
                 .product(name: "Graph", package: "graph"),
                 .product(name: "Lexer", package: "lexer"),
                 .product(name: "Index", package: "index"),
                 .product(name: "Tagged", package: "tagged"),
             ],
-            path: "Sources/YAML Standard"
+            path: "Sources/YAML Org YAML"
         ),
         .testTarget(
-            name: "YAML Standard Tests",
-            dependencies: [.target(name: "YAML Standard")],
-            path: "Tests/YAML Standard Tests"
+            name: "YAML Org YAML Tests",
+            dependencies: [.target(name: "YAML Org YAML")],
+            path: "Tests/YAML Org YAML Tests"
         ),
     ],
     swiftLanguageModes: [.v6]
