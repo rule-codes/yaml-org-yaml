@@ -1,5 +1,5 @@
 import Testing
-import YAML_Org_YAML
+import YAML_YAML
 
 enum `YAML.Representation.Graph Boundary Tests` {}
 

@@ -12,7 +12,7 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "YAML Org YAML", targets: ["YAML Org YAML"])
+        .library(name: "YAML YAML", targets: ["YAML YAML"])
     ],
     dependencies: [
         .package(
@@ -34,19 +34,19 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "YAML Org YAML",
+            name: "YAML YAML",
             dependencies: [
                 .product(name: "Graph", package: "graph"),
                 .product(name: "Lexer", package: "lexer"),
                 .product(name: "Index", package: "index"),
                 .product(name: "Tagged", package: "tagged"),
             ],
-            path: "Sources/YAML Org YAML"
+            path: "Sources/YAML YAML"
         ),
         .testTarget(
-            name: "YAML Org YAML Tests",
-            dependencies: [.target(name: "YAML Org YAML")],
-            path: "Tests/YAML Org YAML Tests"
+            name: "YAML YAML Tests",
+            dependencies: [.target(name: "YAML YAML")],
+            path: "Tests/YAML YAML Tests"
         ),
     ],
     swiftLanguageModes: [.v6]
