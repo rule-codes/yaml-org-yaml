@@ -1,8 +1,0 @@
-description: "YAML 1.2 specification models for Swift."
-topics:
-  - standards
-  - yaml
-homepage: "https://rule.codes"
-readme:
-  family: E
-class: standard
