@@ -1,5 +1,5 @@
 extension YAML {
-    @frozen
+    // UNFROZEN: local tags and the two non-specific tags, ! and ?, are still to be told apart.
     public enum Tag: Sendable, Equatable, Hashable {
         case nonSpecific
         case string

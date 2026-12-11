@@ -1,7 +1,7 @@
 public import Lexer
 
 extension YAML.Serialization {
-    @frozen
+    // UNFROZEN: events gain end marks and the implicit flags of the spec as the parser grows.
     public enum Event: Sendable, Equatable {
         case streamStart(Lexer.Position)
         case streamEnd(Lexer.Position)

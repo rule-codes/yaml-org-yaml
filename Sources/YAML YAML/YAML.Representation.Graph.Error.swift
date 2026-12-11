@@ -2,7 +2,7 @@ import Graph
 public import Tagged
 
 extension YAML.Representation.Graph {
-    @frozen
+    // UNFROZEN: a list of failures that grows with the checks the graph makes.
     public enum Error: Swift::Error, Sendable, Equatable {
         case invalidRoot(YAML.Representation.Node.Identifier)
         case invalidReference
